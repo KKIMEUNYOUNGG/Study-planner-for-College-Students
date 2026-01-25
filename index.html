@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ko">
+  <!-- 헤드 영역 시작 -->
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Study Planner Dashboard</title>
+
+      <!-- 부트스트랩 cdn -->
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+      <!-- 부트스트랩 Icons -->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+      <!-- 구글 폰트 -->   
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+      <!-- CSS 스타일 파일 -->
+      <link rel="stylesheet" href="./css/style.css">
+  </head>
+  <!-- 헤드 영역 끝 -->
+
+  <!-- 바디 영역 시작 -->
+  <body id="top" class="app-bg">
+
+    <!-- 상단바 -->
+    <header class="topbar">
+      <div class="container-fluid px-3 py-2">
+        <div class="row g-2 align-items-center">
+          <div class="col-auto">
+              <a class="navbar-brand d-flex align-items-center gap-2 mb-0 text-decoration-none text-dark" href="./index.html">
+              <i class="bi bi-marker-tip fs-2"></i>
+              <span class="fw-semibold" style="font-size: xx-large;">Study Planner</span>
+              </a>
+          </div>
+          
+          <!-- 검색바 -->
+          <div class="col-12 col-sm">
+              <div class="input-group searchbar flex-nowrap">
+                <input class="form-control" type="search" placeholder="검색" aria-label="검색">
+                <span class="input-group-text">
+                  <i class="bi bi-search"></i>
+                </span>
+              </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="container-fluid">
+      <div class="row g-0">
+        <!-- 왼쪽 사이드바 영역 시작 -->
+        <aside class="col-lg-3 col-xl-2 sidebar">
+          <div class="sidebar-inner">
+            <div class="d-flex align-items-center justify-content-between mb-2">
+              <div class="small text-secondary">Subjects</div>
+              <span class="badge text-bg-light border">5</span>
+            </div>
+
+            <!-- 과목 폴더 목록 시작 -->
+            <div class="folder-list">
+              <!-- 전공 폴더 시작 -->
+              <details class="folder">
+                <summary class="folder-summary">
+                  <span class="d-flex align-items-center gap-2">
+                    <i class="bi bi-folder2-open"></i>
+                    <span class="fw-semibold">전공</span>
+                  </span>
+                  <span class="badge text-bg-light border">3</span>
+                </summary>
+
+                <div class="folder-body">
+                  <a class="subject-link" href="./sub_01.html">
+                    <span class="d-flex align-items-center gap-2 min-w-0">
+                      <i class="bi bi-book"></i>
+                      <span class="text-truncate">파이썬을이용한데이터사이언스</span>
+                    </span>
+                  </a>
+
+                  <a class="subject-link" href="./sub_02.html">
+                    <span class="d-flex align-items-center gap-2 min-w-0">
+                      <i class="bi bi-book"></i>
+                      <span class="text-truncate">선형대수학</span>
+                    </span>
+                  </a>
+
+                  <a class="subject-link" href="./sub_03.html">
+                    <span class="d-flex align-items-center gap-2 min-w-0">
+                      <i class="bi bi-book"></i>
+                      <span class="text-truncate">알고리즘</span>
+                    </span>
+                  </a>
+                </div>
+              </details>
+              <!-- 전공 폴더 끝 -->
+
+              <!-- 교양 폴더 시작 -->
+              <details class="folder">
+                <summary class="folder-summary">
+                  <span class="d-flex align-items-center gap-2">
+                    <i class="bi bi-folder2-open"></i>
+                    <span class="fw-semibold">교양</span>
+                  </span>
+                  <span class="badge text-bg-light border">2</span>
+                </summary>
+
+                <div class="folder-body">
+                  <a class="subject-link" href="./sub_11.html">
+                    <span class="d-flex align-items-center gap-2 min-w-0">
+                      <i class="bi bi-book"></i>
+                      <span class="text-truncate">미생물의이해</span>
+                    </span>
+                  </a>
+
+                  <a class="subject-link" href="./sub_12.html">
+                    <span class="d-flex align-items-center gap-2 min-w-0">
+                      <i class="bi bi-book"></i>
+                      <span class="text-truncate">웹페이지저작기초</span>
+                    </span>
+                  </a>
+                </div>
+              </details>
+              <!-- 교양 폴더 끝 -->
+            </div>
+            <!-- 과목 폴더 목록 끝 -->
+
+            <hr class="my-3">
+
+            <!-- 대시보드 홈 버튼 -->
+            <a class="btn btn-light w-100 text-start" href="./index.html">
+              <i class="bi bi-house me-2"></i>
+              대시보드 홈
+            </a>
+          </div>
+        </aside>
+        <!-- 왼쪽 사이드바 영역 끝 -->
+
+        <!-- 메인 영역 시작 -->
+        <main class="col-12 col-lg-9 col-xl-10">
+          <div class="content p-3 p-md-4">
+            <!-- 스케줄 영역 시작 -->
+            <div class="d-flex flex-wrap align-items-end justify-content-between gap-2 mb-3">
+              <div>
+                <div class="small text-secondary">schedule</div>
+                <h1 class="h3 mb-0 fw-bold">Dashboard</h1>
+                <div class="text-secondary mt-1">
+                  다가오는 일정과 할 일을 한눈에 정리하세요.
+                </div>
+              </div>
+            </div>
+            <!-- 스케줄 영역 끝 -->
+
+            <div class="hero-banner mt-2">
+              <img class="hero-img" src="./image/img.jpg" alt="따뜻한 공부 책상 배너">
+            </div>
+
+            <div class="row g-3">
+              <!-- Overview 영역 시작-->
+              <div class="col-12 col-xl-7">
+                <div class="card soft-card h-100">
+                  <div class="card-body">
+                    <div class="small text-secondary">Overview</div>
+                    <h2 class="h5 mb-3">이번 주 학습 요약</h2>
+
+                    <div class="row g-3">
+                      <div class="col-12 col-md-6">
+                        <div class="mini-tile">
+                          <div class="mini-icon">
+                            <i class="bi bi-calendar3"></i>
+                          </div>
+                          <div>
+                            <div class="mini-label">다가오는 일정</div>
+                            <div class="mini-value">3건</div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-12 col-md-6">
+                        <div class="mini-tile">
+                          <div class="mini-icon">
+                            <i class="bi bi-check2-square"></i>
+                          </div>
+                          <div>
+                            <div class="mini-label">미완료 To-do</div>
+                            <div class="mini-value">2개</div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-12 col-md-6">
+                        <div class="mini-tile">
+                          <div class="mini-icon">
+                            <i class="bi bi-journals"></i>
+                          </div>
+                          <div>
+                            <div class="mini-label">핵심 노트</div>
+                            <div class="mini-value">9개</div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="col-12 col-md-6">
+                        <div class="mini-tile">
+                          <div class="mini-icon">
+                            <i class="bi bi-graph-up"></i>
+                          </div>
+                          <div>
+                            <div class="mini-label">평균 진도</div>
+                            <div class="mini-value">35%</div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <hr class="my-3">
+                    <div class="small text-secondary mb-1">Tip</div>
+                    <div class="fw-semibold">
+                      과목을 선택하면 과목 상세(일정/노트/체크리스트)를 확인할 수 있어요.
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Overview 영역 끝-->
+
+              <!-- Upcoming + Today 영역 시작-->
+              <div class="col-12 col-xl-5">
+                <div class="card soft-card">
+                  <div class="card-body">
+                    <div class="d-flex align-items-start justify-content-between mb-2">
+                      <div>
+                        <div class="small text-secondary">Upcoming</div>
+                        <h2 class="h5 mb-0">다가오는 일정</h2>
+                      </div>
+                      <i class="bi bi-alarm text-secondary"></i>
+                    </div>
+
+                    <div class="list-group list-group-flush">
+                      <a class="list-group-item list-group-item-action" href="./sub_01.html">
+                        <div class="fw-semibold">통계 문제 1~10</div>
+                        <div class="small text-secondary">
+                          파이썬을이용한데이터사이언스 · 2025-12-13
+                        </div>
+                      </a>
+                      <a class="list-group-item list-group-item-action" href="./sub_02.html">
+                        <div class="fw-semibold">대각화 연습문제</div>
+                        <div class="small text-secondary">
+                          선형대수학 · 2025-12-14
+                        </div>
+                      </a>
+                      <a class="list-group-item list-group-item-action" href="./sub_03.html">
+                        <div class="fw-semibold">깊이우선탐색·너비우선탐색 차이점 보고서 작성</div>
+                        <div class="small text-secondary">
+                          알고리즘 · 2025-12-17
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="card soft-card mt-3">
+                  <div class="card-body">
+                    <div class="d-flex align-items-start justify-content-between mb-2">
+                      <div>
+                        <div class="small text-secondary">Today</div>
+                        <h2 class="h5 mb-0">오늘의 To-do</h2>
+                      </div>
+                      <i class="bi bi-check2 text-secondary"></i>
+                    </div>
+
+                    <div class="todo-lite">
+                      <div class="todo-row">
+                        <input type="checkbox" id="d1" checked>
+                        <label for="d1">강의노트 1주차 정리</label>
+                      </div>
+                      <div class="todo-row">
+                        <input type="checkbox" id="d2">
+                        <label for="d2">통계 문제 1~5</label>
+                      </div>
+                      <div class="todo-row">
+                        <input type="checkbox" id="d3">
+                        <label for="d3">깊이우선탐색 vs 너비우선탐색 차이 정리</label>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Upcoming + Today 영역 끝-->
+            </div>
+          </div>
+        </main>
+        <!-- 메인 섹션 끝 -->
+      </div>
+    </div>
+
+    <!-- 푸터 영역 시작 -->
+    <footer class="pt-4 pb-3 text-center text-secondary small"> © 데이터사이언스학과 김은영 · Study Planner Dashboard </footer>
+    <!-- 푸터 영역 끝 -->
+  </body>
+  <!-- 바디 영역 끝 -->
+</html>

@@ -1,0 +1,281 @@
+/* 기본 색 / 글꼴 */
+:root {
+  --bg: #f3f4f6;
+  --panel: #ffffff;
+  --text: #111827;
+  --muted: #6b7280; 
+  --border: #e5e7eb;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --radius: 18px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+.app-bg {
+  background: var(--bg);
+}
+
+/* 상단바 */
+.topbar {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 1050;
+}
+
+/* 인덱스 검색창 */
+.searchbar .input-group-text,
+.searchbar .form-control {
+  border-color: var(--border);
+}
+
+.searchbar .input-group-text {
+  border-top-left-radius: 999px;
+  border-bottom-left-radius: 999px;
+}
+
+.searchbar .form-control {
+  border-top-right-radius: 999px;
+  border-bottom-right-radius: 999px;
+}
+
+/* 사이드바 카드 */
+.sidebar-inner {
+  margin: 12px;
+  padding: 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* 폴더(details) */
+details > summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.folder {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #fff;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.folder-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+}
+
+.folder-body {
+  border-top: 1px solid var(--border);
+  padding: 8px;
+}
+
+/* 과목 링크 */
+.subject-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 12px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.subject-link:hover {
+  background: rgba(0, 0, 0, .04);
+}
+
+.subject-link.active {
+  background: #111827;
+  color: #fff;
+}
+
+.subject-link.active .badge {
+  background: rgba(255, 255, 255, .18) !important;
+  color: #fff !important;
+  border-color: rgba(255, 255, 255, .25) !important;
+}
+
+/* 카드 공통 */
+.soft-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+/* 인덱스 미니 타일 */
+.mini-tile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #fff;
+}
+
+.mini-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.mini-label {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.mini-value {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* 리스트 (Upcoming) */
+.list-group-item {
+  border-color: var(--border) !important;
+  padding: 12px 0;
+}
+
+/* To-do */
+.todo-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.todo-row:last-child {
+  border-bottom: 0;
+}
+
+.todo-row input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+}
+
+.todo-row input:checked + label {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+/* 버튼 / 배지 공통 스타일 */
+.btn {
+  border-radius: 14px;
+}
+
+.badge {
+  border-radius: 999px;
+}
+
+/* 노트 카드 */
+.note-card {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 10px 12px;
+  background: #fff;
+}
+
+.note-card:hover {
+  background: rgba(0, 0, 0, .03);
+}
+
+.note-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.note-meta {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* 노트 오버레이 (:target) */
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, .3);
+  z-index: 1300;
+}
+
+.overlay:target {
+  display: flex;
+}
+
+.overlay-card {
+  width: 100%;
+  max-width: 600px;
+  max-height: 80vh;
+  overflow: auto;
+  background: #fff;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+}
+
+/* 모바일 사이드바 토글용 체크박스/오버레이 */
+.nav-toggle {
+  position: absolute;
+  left: -9999px;
+}
+
+.nav-overlay {
+  display: none;
+}
+
+/* 사이드바 과목명 줄바꿈 허용 */
+.sidebar .subject-link .text-truncate{
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+.hero-img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+  display: block;
+}
+
+/* 메인 타이틀 배너 */
+.hero-banner {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+/* 배너 이미지 */
+.hero-img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+}

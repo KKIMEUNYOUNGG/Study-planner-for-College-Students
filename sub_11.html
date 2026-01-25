@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="ko">
+  <!-- 헤드 영역 시작 -->
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>UTT0008-01 · 미생물의이해</title>
+
+      <!-- 부트스트랩 cdn -->
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+      <!-- 부트스트랩 Icons -->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+      <!-- 구글 폰트 -->   
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+      <!-- CSS 스타일 파일 -->
+      <link rel="stylesheet" href="./css/style.css">
+  </head>
+  <!-- 헤드 영역 끝 -->
+
+  <!-- 바디 영역 시작 -->
+  <body id="top" class="app-bg">
+
+    <!-- 상단바 -->
+    <header class="topbar">
+      <div class="container-fluid px-3 py-2">
+        <div class="row g-2 align-items-center">
+          <div class="col-auto">
+              <a class="navbar-brand d-flex align-items-center gap-2 mb-0 text-decoration-none text-dark" href="./index.html">
+              <i class="bi bi-marker-tip fs-2"></i>
+              <span class="fw-semibold" style="font-size: xx-large;">Study Planner</span>
+              </a>
+          </div>
+          
+          <!-- 검색바 -->
+          <div class="col-12 col-sm">
+              <div class="input-group searchbar flex-nowrap">
+                <input class="form-control" type="search" placeholder="검색" aria-label="검색">
+                <span class="input-group-text">
+                  <i class="bi bi-search"></i>
+                </span>
+              </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="container-fluid">
+      <div class="row g-0">
+        <!-- 왼쪽 사이드바 영역 시작 -->
+        <aside class="col-lg-3 col-xl-2 sidebar">
+          <div class="sidebar-inner">
+            <div class="d-flex align-items-center justify-content-between mb-2">
+              <div class="small text-secondary">Subjects</div>
+              <span class="badge text-bg-light border">5</span>
+            </div>
+
+            <!-- 과목 폴더 목록 시작 -->
+            <div class="folder-list">
+              <!-- 전공 폴더 시작 -->
+              <details class="folder">
+                <summary class="folder-summary">
+                  <span class="d-flex align-items-center gap-2">
+                    <i class="bi bi-folder2-open"></i>
+                    <span class="fw-semibold">전공</span>
+                  </span>
+                  <span class="badge text-bg-light border">3</span>
+                </summary>
+
+                <div class="folder-body">
+                  <a class="subject-link" href="./sub_01.html">
+                    <span class="d-flex align-items-center gap-2 min-w-0">
+                      <i class="bi bi-book"></i>
+                      <span class="text-truncate">파이썬을이용한데이터사이언스</span>
+                    </span>
+                  </a>
+
+                  <a class="subject-link" href="./sub_02.html">
+                    <span class="d-flex align-items-center gap-2 min-w-0">
+                      <i class="bi bi-book"></i>
+                      <span class="text-truncate">선형대수학</span>
+                    </span>
+                  </a>
+
+                  <a class="subject-link" href="./sub_03.html">
+                    <span class="d-flex align-items-center gap-2 min-w-0">
+                      <i class="bi bi-book"></i>
+                      <span class="text-truncate">알고리즘</span>
+                    </span>
+                  </a>
+                </div>
+              </details>
+              <!-- 전공 폴더 끝 -->
+
+              <!-- 교양 폴더 시작 -->
+              <details open class="folder">
+                <summary class="folder-summary">
+                  <span class="d-flex align-items-center gap-2">
+                    <i class="bi bi-folder2-open"></i>
+                    <span class="fw-semibold">교양</span>
+                  </span>
+                  <span class="badge text-bg-light border">2</span>
+                </summary>
+
+                <div class="folder-body">
+                  <a class="subject-link bg-dark text-white" aria-current="page" href="./sub_11.html">
+                    <span class="d-flex align-items-center gap-2 min-w-0">
+                      <i class="bi bi-book"></i>
+                      <span class="text-truncate">미생물의이해</span>
+                    </span>
+                  </a>
+
+                  <a class="subject-link" href="./sub_12.html">
+                    <span class="d-flex align-items-center gap-2 min-w-0">
+                      <i class="bi bi-book"></i>
+                      <span class="text-truncate">웹페이지저작기초</span>
+                    </span>
+                  </a>
+                </div>
+              </details>
+              <!-- 교양 폴더 끝 -->
+            </div>
+            <!-- 과목 폴더 목록 끝 -->
+
+            <hr class="my-3">
+
+            <!-- 대시보드 홈 버튼 -->
+            <a class="btn btn-light w-100 text-start" href="./index.html">
+              <i class="bi bi-house me-2"></i>
+              대시보드 홈
+            </a>
+          </div>
+        </aside>
+        <!-- 왼쪽 사이드바 영역 끝 -->
+
+        <!-- 메인 영역 시작 -->
+        <main class="col-12 col-lg-9 col-xl-10">
+          <div class="content p-3 p-md-4">
+            <!-- 과목 카드 시작 -->
+            <section class="subject-card soft-card p-3 p-md-4">
+              <!-- 과목 이름 및 요약 시작 -->
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+                <div>
+                  <div class="small text-secondary">Subject</div>
+                  <h1 class="h4 mb-0">미생물의이해</h1>
+                  <div class="text-secondary mt-1">일정 · 핵심 노트 · To-do · 진도</div>
+                </div>
+
+                <div class="d-flex gap-2">
+                  <span class="badge text-bg-light border d-inline-flex align-items-center">
+                    <i class="bi bi-folder2 me-1"></i>교양
+                  </span>
+                  <span class="badge text-bg-light border d-inline-flex align-items-center">
+                    UTT0008-01
+                  </span>
+                </div>
+              </div>
+              <!-- 과목 이름 및 요약 끝 -->
+
+              <!-- 진도 표시 시작 -->
+              <div class="mt-3">
+                <div class="d-flex align-items-center justify-content-between">
+                  <div class="small text-secondary">진도</div>
+                  <div class="small fw-semibold">20%</div>
+                </div>
+
+                <div
+                  class="progress"
+                  role="progressbar"
+                  aria-label="진도"
+                  aria-valuenow="20"
+                  aria-valuemin="0"
+                  aria-valuemax="100">
+                  <div class="progress-bar" style="width: 20%"></div>
+                </div>
+              </div>
+              <!-- 진도 표시 끝 -->
+
+              <hr class="my-3">
+
+              <div class="row g-3">
+                <!-- 일정표 영역 시작 -->
+                <div class="col-12 col-xl-7">
+                  <div class="card soft-card">
+                    <div class="card-body">
+                      <div class="small text-secondary">Schedule</div>
+                      <h2 class="h6 mb-2">일정 계획표</h2>
+
+                      <div class="table-responsive">
+                        <table class="table table-sm align-middle table-plan">
+                          <thead>
+                            <tr>
+                              <th style="width: 80px;">주차</th>
+                              <th>내용</th>
+                              <th style="width: 220px;">과제/연습</th>
+                              <th style="width: 140px;">마감</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td class="fw-semibold">1</td>
+                              <td>Introduction <br>1. 정상균총이란?</td>
+                              <td>정상균총 개념 정리</td>
+                              <td class="text-secondary"></td>
+                            </tr>
+                            <tr>
+                              <td class="fw-semibold">2</td>
+                              <td>장내세균의 유익</td>
+                              <td>장내세균 위치·역할 정리</td>
+                              <td class="text-secondary"></td>
+                            </tr>
+                            <tr>
+                              <td class="fw-semibold">3</td>
+                              <td>미생물 주방장(1) 술발효</td>
+                              <td>술 발효 미생물 이름·원리 요약</td>
+                              <td class="text-secondary"></td>
+                            </tr>
+                            <tr>
+                              <td class="fw-semibold">4</td>
+                              <td>미생물 주방장(2) 유산균 발효</td>
+                              <td>요구르트·치즈·김치 유산균 정리</td>
+                              <td class="text-secondary"></td>
+                            </tr>
+                            <tr>
+                              <td class="fw-semibold">5</td>
+                              <td>메주발효, 바이오에너지, 하수처리</td>
+                              <td>메주/된장 발효·바이오에너지·정수 과정 정리</td>
+                              <td class="text-secondary"></td>
+                            </tr>
+                            <tr>
+                              <td class="fw-semibold">6</td>
+                              <td>한글날 휴강 · 지정보강 안내</td>
+                              <td></td>
+                              <td class="text-secondary">10/9 [한글날] → 12/11 [지정보강일]</td>
+                            </tr>
+                            <tr>
+                              <td class="fw-semibold">7</td>
+                              <td>식중독과 수돗물</td>
+                              <td>식중독·수인성 세균 사례 정리</td>
+                              <td class="text-secondary"></td>
+                            </tr>
+                            <tr>
+                              <td class="fw-semibold">8</td>
+                              <td>중간고사</td>
+                              <td></td>
+                              <td class="text-secondary">10/23 [중간고사]</td>
+                            </tr>
+                            <tr>
+                              <td class="fw-semibold">9</td>
+                              <td>팬데믹과 생물무기</td>
+                              <td>팬데믹 사례·탄저균과 바이오테러 정리</td>
+                              <td class="text-secondary"></td>
+                            </tr>
+                            <tr>
+                              <td class="fw-semibold">10</td>
+                              <td>백신의 축복</td>
+                              <td>천연두 퇴치·백신 기능·광견병 백신 원리 정리</td>
+                              <td class="text-secondary"></td>
+                            </tr>
+                            <tr>
+                              <td class="fw-semibold">11</td>
+                              <td>사스와 코로나팬데믹</td>
+                              <td>사스·메르스·코로나19 비교</td>
+                              <td class="text-secondary"></td>
+                            </tr>
+                            <tr>
+                              <td class="fw-semibold">12</td>
+                              <td>반복되는 독감·조류독감·신종플루</td>
+                              <td>독감·조류독감·신종플루 발병 원리 정리</td>
+                              <td class="text-secondary"></td>
+                            </tr>
+                            <tr>
+                              <td class="fw-semibold">13</td>
+                              <td>광우병에서 벗어나자</td>
+                              <td>프리온·광우병 원인 및 위험 부위 정리</td>
+                              <td class="text-secondary"></td>
+                            </tr>
+                            <tr>
+                              <td class="fw-semibold">14</td>
+                              <td>에이즈 전염과 치료</td>
+                              <td>HIV 전염 경로·예방·치료 요약</td>
+                              <td class="text-secondary"></td>
+                            </tr>
+                            <tr>
+                              <td class="fw-semibold">15</td>
+                              <td>지정보강 및 기말고사 안내</td>
+                              <td></td>
+                              <td class="text-secondary">12/11 [지정보강] · 12/18 [기말고사]</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- 일정표 영역 끝 -->
+
+                <!-- 오른쪽: 노트 + To-do 시작 -->
+                <div class="col-12 col-xl-5">
+                  <!-- 핵심 노트 카드 영역 시작 -->
+                  <div class="card soft-card">
+                    <div class="card-body">
+                      <div class="small text-secondary">Notes</div>
+                      <h2 class="h6 mb-2">핵심 노트</h2>
+
+                      <a class="note-card d-block text-decoration-none text-dark" href="#note-micro-01">
+                        <div class="note-title">1. 정상균총이란?</div>
+                        <div class="note-meta">
+                          <span class="badge text-bg-light border me-2">요약</span>
+                          <i class="bi bi-clock me-1"></i>2025-12-03
+                        </div>
+                      </a>
+
+                      <a class="note-card d-block text-decoration-none text-dark mt-2" href="#note-micro-02">
+                        <div class="note-title">2. 장내세균의 유익</div>
+                        <div class="note-meta">
+                          <span class="badge text-bg-light border me-2">요약</span>
+                          <i class="bi bi-clock me-1"></i>2025-12-03
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                  <!-- 핵심 노트 카드 영역 끝 -->
+
+                  <!-- To-do 영역 시작 -->
+                  <div class="card soft-card mt-3">
+                    <div class="card-body">
+                      <div class="small text-secondary">To-do</div>
+                      <h2 class="h6 mb-2">체크리스트</h2>
+
+                      <div class="todo-lite">
+                        <div class="todo-row">
+                          <input type="checkbox" id="micro1">
+                          <label for="micro1">장내 세균의 학명 암기</label>
+                        </div>
+                        <div class="todo-row">
+                          <input type="checkbox" id="micro2">
+                          <label for="micro2">정상균총 정리</label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- To-do 영역 끝 -->
+                </div>
+                <!-- 오른쪽: 노트 + To-do 끝 -->
+              </div>
+            </section>
+            <!-- 과목 카드 끝 -->
+          </div>
+        </main>
+        <!-- 메인 영역 끝 -->
+      </div>
+    </div>
+
+    <!-- 노트 영역 시작 -->
+    <section id="note-micro-01" class="overlay">
+      <div class="overlay-card">
+        <div class="d-flex align-items-start justify-content-between gap-2">
+          <div>
+            <h3 class="h5 mb-1">1. 정상균총이란?</h3>
+            <div class="small text-secondary">미생물의이해 · 요약 · 2025-12-03</div>
+          </div>
+          <a class="btn btn-light border" href="#top" aria-label="닫기">
+            <i class="bi bi-x-lg"></i>
+          </a>
+        </div>
+        <hr>
+        <p class="mb-2">우리도 모르게 사람과 공생하고 있는 미생물 그리고 정상균총을 이해한다.</p>
+      </div>
+    </section>
+    <!-- 노트 영역 끝 -->
+
+    <!-- 노트 영역 시작 -->
+    <section id="note-micro-02" class="overlay">
+      <div class="overlay-card">
+        <div class="d-flex align-items-start justify-content-between gap-2">
+          <div>
+            <h3 class="h5 mb-1">2. 장내세균의 유익</h3>
+            <div class="small text-secondary">미생물의이해 · 요약 · 2025-12-03</div>
+          </div>
+          <a class="btn btn-light border" href="#top" aria-label="닫기">
+            <i class="bi bi-x-lg"></i>
+          </a>
+        </div>
+        <hr>
+        <p class="mb-2">사람의 위, 소장, 대장에 살고 있는 장내세균을 이해한다.</p>
+      </div>
+    </section>
+    <!-- 노트 영역 끝 -->
+
+    <!-- 푸터 영역 시작 -->
+    <footer class="pt-4 pb-3 text-center text-secondary small"> © 2025 김은영 · Study Planner Dashboard </footer>
+    <!-- 푸터 영역 끝 -->
+  </body>
+  <!-- 바디 영역 끝 -->
+</html>
